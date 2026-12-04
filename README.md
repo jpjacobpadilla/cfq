@@ -24,6 +24,8 @@ CFQ's API design is inspired by [TaskIQ](https://github.com/taskiq-python/taskiq
 
 ```bash
 uv add cfq
+# or
+pip install cfq
 ```
 
 ### CFQ Parameters
